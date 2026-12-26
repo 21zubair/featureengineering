@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feature Engineering Paper Reviews</title>
+  <meta name="description" content="Reviews and summaries of feature engineering research.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #5d6678;
+      --accent: #5b4bdb;
+      --line: #e7e9ef;
+      --paper: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: #f7f8fb;
+    }
+    nav {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, .92);
+    }
+    .nav-inner, main {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+    .brand { font-weight: 750; }
+    .nav-link {
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 12px;
+      background: var(--paper);
+    }
+    main { padding: 72px 0 48px; }
+    .hero {
+      max-width: 760px;
+      margin-bottom: 56px;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: .98;
+      letter-spacing: -.055em;
+    }
+    .hero p {
+      max-width: 650px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1.55;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      min-height: 190px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--paper);
+    }
+    .card h2 { margin: 0 0 10px; font-size: 20px; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.55; }
+    .empty {
+      grid-column: 1 / -1;
+      border: 1px dashed #cfd3de;
+      border-radius: 14px;
+      padding: 28px;
+      text-align: center;
+      color: var(--muted);
+      background: var(--paper);
+    }
+    .empty a { color: var(--accent); font-weight: 700; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 36px;
+      color: var(--muted);
+    }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      main { padding-top: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">Feature Engineering Reviews</div>
+      <a class="nav-link" href="https://github.com/21zubair/featureengineering">GitHub</a>
+    </div>
+  </nav>
+  <main>
+    <section class="hero">
+      <h1>Research, reviewed.</h1>
+      <p>Concise reviews and summaries of feature engineering research, with links to original papers and practical insights for machine learning practitioners.</p>
+    </section>
+    <section class="grid" aria-label="Research library">
+      <article class="card">
+        <h2>Paper reviews</h2>
+        <p>Detailed reviews covering methods, experiments, limitations, and practical implications.</p>
+      </article>
+      <article class="card">
+        <h2>Daily summaries</h2>
+        <p>Short, original summaries of relevant feature engineering research.</p>
+      </article>
+      <article class="card">
+        <h2>Official sources</h2>
+        <p>Direct links to publishers, arXiv, DOI records, and open-access repositories.</p>
+      </article>
+      <div class="empty">
+        Reviews are coming soon. <a href="https://github.com/21zubair/featureengineering/issues/new?template=paper-review.yml">Suggest a paper</a>.
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="nav-inner">© 2026 Zubair. Original summaries; external papers remain with their publishers.</div>
+  </footer>
+</body>
+</html>
