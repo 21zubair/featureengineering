@@ -32,3 +32,8 @@ Each review should include:
 - Personal assessment
 
 Use [`TEMPLATE.md`](TEMPLATE.md) as the starting point.
+
+## Contributors
+
+- [Zubair](https://github.com/21zubair)
+- [GitHub Copilot](https://github.com/features/copilot)
