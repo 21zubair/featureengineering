@@ -1,0 +1,27 @@
+name: Feature engineering paper review
+description: Suggest a paper for review
+title: "Review: "
+labels: ["paper-review"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official paper URL
+    validations:
+      required: true
+  - type: input
+    id: identifier
+    attributes:
+      label: DOI or arXiv ID
+  - type: textarea
+    id: topic
+    attributes:
+      label: Why is this paper relevant?
+    validations:
+      required: true
